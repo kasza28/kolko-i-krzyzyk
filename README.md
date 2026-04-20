@@ -73,8 +73,10 @@ pip install pygame numpy
 
 1. Otwórz terminal w folderze projektu
 
-2. Zainstaluj wymagania (jeśli jeszcze nie masz):
+2. Zainstaluj biblioteki (jeśli jeszcze nie masz)
+
+3. Uruchom grę:
 
 ```bash
-pip install pygame numpy
+python tic_tac_toe.py
 ```
