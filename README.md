@@ -70,3 +70,11 @@ pip install pygame numpy
 ---
 
 ## ▶️ Uruchomienie
+
+1. Otwórz terminal w folderze projektu
+
+2. Zainstaluj wymagania (jeśli jeszcze nie masz):
+
+```bash
+pip install pygame numpy
+```
